@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sezan Oral</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" referrerpolicy="no-referrer">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    (function () {
+      var t;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a class="nav-name" href="#about">Sezan's Webpage</a>
+    <button type="button" class="theme-toggle">
+      <i class="fa-solid fa-moon" aria-hidden="true"></i>
+      <i class="fa-solid fa-sun" aria-hidden="true"></i>
+    </button>
+  </nav>
+
+  <main class="bento">
+
+    <!-- PHOTO -->
+    <div class="card photo-card">
+      <img src="sezan_oral_photo.jpg" alt="Sezan Oral">
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about" class="card">
+        <h1 class="hero-name">Sezan Oral</h1>
+        <div class="hero-tag">PhD Researcher</div>
+        <p class="hero-affiliation">Department of Psychology · University of Luxembourg</p>
+        <p class="hero-bio">
+          I'm Sezan. I work on developing methods for comparing representations and using them to better understand visual neural network representations. I am conducting my PhD research with Prof. Heiko Schütt.
+        </p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="card">
+      <div class="section-label">Contact</div>
+      <div class="socials">
+          <a class="social-link"
+            href="https://scholar.google.com/citations?hl=en&user=S-GuiPAAAAAJ&view_op=list_works&sortby=pubdate"
+            target="_blank"
+            rel="noopener">
+            <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+            <span>Scholar</span>
+          </a>
+          <a class="social-link"
+            href="https://linkedin.com/in/sezanmert"
+            target="_blank"
+            rel="noopener">
+            <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+            <span>LinkedIn</span>
+          </a>
+          <a class="social-link"
+            href="https://github.com/sezanmert"
+            target="_blank"
+            rel="noopener">
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+            <span>GitHub</span>
+          </a>
+          <a class="social-link"
+            href="mailto:sezan.oral@uni.lu">
+            <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+            <span>Email</span>
+          </a>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="card" id="projects">
+      <div class="fit">
+      <div class="section-label">Repositories</div>
+      <h2>Projects &amp; Codes</h2>
+      <div class="project-grid">
+
+        <div class="project-item">
+          <div class="project-header">
+            <div class="project-title">BayesCompare Toolbox</div>
+            <span class="project-status">Active</span>
+          </div>
+          <p class="project-desc">
+           We are developing a toolbox for computing representational similarities using BayesCompare. 
+           BayesCompare is a new representational similarity measure that yields <b>stable</b> results even with small numbers of images, 
+           has <b>true metrics</b> within its framework, and is <b>differentiable</b>.
+           The toolbox enables the extraction of intermediate neural network activations and their comparison with neural data. 
+           Its main functions are already available, and we are continuously expanding its capabilities and improving its efficiency.
+          </p>
+          <a class="btn btn-primary" target="_blank" rel="noopener noreferrer" href="https://github.com/Schuett-lab/BayesCompare">GitHub Repo ↗</a>
+        </div>
+
+      </div>
+      </div>
+    </section>
+
+    <!-- PUBLICATIONS -->
+    <section class="card" id="publications">
+      <div class="section-label">Publications</div>
+      <h2>Selected Publications</h2>
+      <div class="pub-list">
+
+        <div class="pub-item">
+          <span class="pub-year">2027</span>
+          <div>
+            <div class="pub-title">Comparing Neural Network Representations with Bayesian Prior Predictive Distributions</div>
+            <div class="pub-authors"><strong>Sezan Oral</strong>, Heiko H. Schütt</div>
+            <div class="pub-venue">International Conference on Learning Representations (ICLR) 2027</div>
+            <div class="pub-links">
+              <!-- <a class="pub-link" href="#">OpenReview</a> -->
+              <a class="pub-link" target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.24517">arXiv</a>
+              <a class="pub-link" target="_blank" rel="noopener noreferrer" href="https://github.com/Schuett-lab/EvaluateBayesCompare">Code</a>
+              <!-- <a class="pub-link" href="#">Poster</a> -->
+            </div>
+          </div>
+        </div>
+
+        <div class="pub-item">
+          <span class="pub-year">2026</span>
+          <div>
+            <div class="pub-title">Which neural network layers have stable representations?</div>
+            <div class="pub-authors"><strong>Sezan Oral</strong>, Juan Jesús Torre Tresols, Heiko H. Schütt</div>
+            <!-- <div class="pub-venue">NeurIPS 2024 Workshop on Mechanistic Interpretability</div> -->
+            <div class="pub-links">
+              <a class="pub-link" target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2612.24650">arXiv</a>
+              <a class="pub-link" target="_blank" rel="noopener noreferrer" href="https://github.com/Schuett-lab/LayerAnalysis">Code</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pub-item">
+          <span class="pub-year">2026</span>
+          <div>
+            <div class="pub-title">Behind and Beyond the Screen: Neural Differences of Live Over Video-Based Action Perception under Attentional Load</div>
+            <div class="pub-authors">Elif Ahsen Cakmakci, <strong>Sezan Oral</strong>, Burcu A Urgen</div>
+            <div class="pub-links">
+              <a class="pub-link" target="_blank" rel="noopener noreferrer" href="https://www.biorxiv.org/content/10.64898/2026.02.23.707376v1.abstract">bioRxiv</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CV -->
+    <section class="card" id="cv">
+      <div class="section-label">CV</div>
+      <h2>Curriculum Vitae</h2>
+
+      <div class="cv-columns">
+      <div class="cv-section">
+        <div class="cv-section-title">Education</div>
+        <div class="cv-entry">
+          <span class="cv-date">2025 – Present</span>
+          <div>
+            <div class="cv-role">PhD in Psychology</div>
+            <div class="cv-place">University of Luxembourg</div>
+          </div>
+        </div>
+        <div class="cv-entry">
+          <span class="cv-date">2022 – 2024</span>
+          <div>
+            <div class="cv-role">MSc in Neuroscience</div>
+            <div class="cv-place">Bilkent University</div>
+          </div>
+        </div>
+        <div class="cv-entry">
+          <span class="cv-date">2016 – 2022</span>
+          <div>
+            <div class="cv-role">BSc in Electrical and Electronics Engineering</div>
+            <div class="cv-place">Middle East Technical University</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cv-section">
+        <div class="cv-section-title">Experience</div>
+        <div class="cv-entry">
+          <span class="cv-date">2025 - Present</span>
+          <div>
+            <div class="cv-role">Graduate Researcher</div>
+            <div class="cv-place">Schütt Lab, University of Luxembourg</div>
+          </div>
+        </div>
+        <div class="cv-entry">
+          <span class="cv-date">2022 – 2025</span>
+          <div>
+            <div class="cv-role">Graduate Researcher</div>
+            <div class="cv-place">Ürgen Lab, National Magnetic Resonance Research Center (UMRAM)</div>
+            <div class="cv-place">Bilkent University</div>
+          </div>
+        </div>
+        <div class="cv-entry">
+          <span class="cv-date">2021-2022</span>
+          <div>
+            <div class="cv-role">Undergraduate Research Assistant</div>
+            <div class="cv-place">Ürgen Lab, National Magnetic Resonance Research Center (UMRAM)</div>
+            <div class="cv-place">Bilkent University</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cv-section">
+        <!-- <div class="cv-section-title">Service &amp; Teaching</div> -->
+         <div class="cv-section-title">Teaching Experience</div>
+
+        <div class="cv-entry">
+          <span class="cv-date">2025</span>
+          <div>
+            <div class="cv-role">Teaching Assistant</div>
+            <div class="cv-role"><em>EEE391 Basics of Signals & Systems</em></div>
+            <div class="cv-place">Dept. of Electrical and Electronics Engineering</div>
+            <div class="cv-place">Bilkent University</div>
+          </div>
+        </div>
+
+        <div class="cv-entry">
+          <span class="cv-date">2022 - 2025</span>
+          <div>
+            <div class="cv-role">Teaching Assistant &amp; TA Coordinator</div>
+            <div class="cv-role"><em>EE321 Signals & Systems</em></div>
+            <div class="cv-place">Dept. of Electrical and Electronics Engineering</div>
+            <div class="cv-place">Bilkent University</div>
+          </div>
+        </div>
+      </div>
+      </div>
+
+      <!-- <div class="cv-download">
+        <a class="btn btn-ghost" href="#">Download full CV (PDF) ↓</a>
+      </div> -->
+    </section>
+
+    </main>
+
+  <footer>
+   Vibe coded :) · Luxembourg
+  </footer>
+
+  <script src="main.js"></script>
+
+</body>
+</html>
