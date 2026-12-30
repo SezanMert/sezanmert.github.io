@@ -381,3 +381,14 @@ footer {
 .theme-toggle:hover { border-color: var(--accent); color: var(--accent); }
 .theme-toggle .fa-sun, :root[data-theme="dark"] .theme-toggle .fa-moon { display: none; }
 :root[data-theme="dark"] .theme-toggle .fa-sun { display: inline-block; }
+
+
+/* smaller photo on phones */
+@media (max-width: 600px) {
+  .photo-card {
+    justify-self: center;
+    width: 180px;
+    height: 225px;
+    min-height: 0;
+  }
+}
